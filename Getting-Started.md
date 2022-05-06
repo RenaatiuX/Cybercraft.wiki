@@ -1,6 +1,6 @@
 # Getting Started with Cyberware
 
-### This guide is updated for version 1.0 of Cyberware
+### This guide is updated for version 1.0 of Cybercraft
 
 ## 1) Setting Up Shop
 
