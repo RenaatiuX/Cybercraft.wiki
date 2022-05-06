@@ -92,9 +92,9 @@ Once you have a blueprint, you can use it to craft a piece of Manufactured-grade
 
 You've learned all you need to know about getting started with Cyberware! Looking for more to do? Check out these guides:
 
-* Want more Cyberware drops? Check out [Hoarding Cyberware.](https://github.com/Flaxbeard/Cyberware/wiki/Guide:-Hoarding-Cyberware)
+* Want more Cyberware drops? Check out [Hoarding Cyberware.](https://github.com/RenaatiuX/Cybercraft/wiki/Guide:-Hoarding-Cyberware)
 
-* Want to organize your Components and Blueprints? Check out [Getting Organized.](https://github.com/Flaxbeard/Cyberware/wiki/Guide:-Getting-Organized)
+* Want to organize your Components and Blueprints? Check out [Getting Organized.](https://github.com/RenaatiuX/Cybercraft/wiki/Guide:-Getting-Organized)
 
 
 
